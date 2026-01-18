@@ -42,3 +42,5 @@ def create_features(req: HouseRequest) -> HouseFeatures:
         has_extra_area=has_extra_area,
         old_house_flag=old_house_flag
     )
+
+

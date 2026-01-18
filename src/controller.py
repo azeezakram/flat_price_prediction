@@ -7,6 +7,8 @@ from fastapi import FastAPI
 from src.entity import HouseRequest
 from src.utils import create_features
 
+
+# uvicorn src.controller:app --host 0.0.0.0 --port 8001    backend run command
 app = FastAPI(title="Flat Price Prediction Backend API")
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

@@ -1,6 +1,8 @@
 import streamlit as st
 import requests
 
+# streamlit run src/ui.py --server.port=8501 --server.address=localhost   ui run command
+
 st.title("Flat Price Prediction")
 st.markdown("""
 This application predicts the price of a flat based on various features.
@@ -56,7 +58,7 @@ if submitted:
         "district_name": district_name
     }
 
-    response = requests.post("http://flat_backend:8001/predict", json=data)
+    response = requests.post("http://localhost:8001/predict", json=data)
 
     if response.status_code == 200:
         price = response.json()["predicted_price"]

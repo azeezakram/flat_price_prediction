@@ -45,6 +45,7 @@ Applies to:
 
 ```text
 ci_flat_price_prediction/
+|-- data/ <--- datasets for analysis and model train and test
 ├── src/
 │   ├── controller.py
 │   ├── ui.py
